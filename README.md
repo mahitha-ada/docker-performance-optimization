@@ -72,7 +72,7 @@ Run the same JMeter plan against ports 3000 and 3001. Record the warm-up, concur
 
 ## Citation
 
-[Software v1.0.0](https://github.com/mahitha-ada/docker-performance-optimization/releases/tag/v1.0.0) by Mahitha Adapa. Use the software entry in [citation.bib](citation.bib) and record the exact revision used. [Citation File Format metadata](CITATION.cff).
+[Software v1.0.1](https://github.com/mahitha-ada/docker-performance-optimization/releases/tag/v1.0.1) is maintained by [@mahitha-ada](https://github.com/mahitha-ada). Use the software entry in [citation.bib](citation.bib) and record the exact revision used. [Citation File Format metadata](CITATION.cff).
 
 ## Related projects
 
