@@ -1,5 +1,7 @@
 # Docker Performance Optimization Demo
 
+[Cite this work](#citation) · [Report a reproduction](https://github.com/mahitha-ada/docker-performance-optimization/issues/new?template=reproduction.yml) · [Related projects](#related-projects)
+
 This repository contains a Node.js application and Docker configuration files that demonstrate various performance optimization techniques for containerized applications.
 
 ## Project Structure
@@ -53,13 +55,27 @@ docker run -p 3001:3000 docker-perf-demo:optimized
 
 1. **Base Image Selection**: Using Alpine-based images for smaller footprint
 2. **Resource Constraints**: Setting appropriate CPU and memory limits
-3. **Production Dependencies**: Using `npm ci --only=production` to reduce image size
+3. **Production Dependencies**: Using `npm install --only=production` to reduce image size
 4. **Non-root User**: Running containers with least privilege
 5. **Memory Management**: Setting Node.js memory limits
 6. **Healthchecks**: Adding container health monitoring
 7. **Caching**: Implementing response caching for improved performance
 8. **Compression**: Using gzip compression for HTTP responses
 
+## Record a comparable run
+
+Run the same JMeter plan against ports 3000 and 3001. Record the warm-up, concurrency, error rate, throughput and p95 for each endpoint. The Compose services differ in resource limits and configuration, so this comparison cannot isolate the effect of a single change.
+
 ## License
 
-MIT
+[MIT](LICENSE)
+
+## Citation
+
+[Software v1.0.0](https://github.com/mahitha-ada/docker-performance-optimization/releases/tag/v1.0.0) by Mahitha Adapa. Use the software entry in [citation.bib](citation.bib) and record the exact revision used. [Citation File Format metadata](CITATION.cff).
+
+## Related projects
+
+- [Micronaut Kafka Streams demo and chaos engineering benchmark](https://github.com/mahitha-ada/kafka-streams)
+- [Docker multi-stage builds for Go, Node.js, Python and Java](https://github.com/mahitha-ada/docker-multistage-builds)
+- [Docker development workflow with Node.js, PostgreSQL and Redis](https://github.com/mahitha-ada/docker-dev-workflow)
